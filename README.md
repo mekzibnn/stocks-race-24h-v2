@@ -13,8 +13,8 @@ closes of each symbol (fingerprint) and replays a verified optimal schedule:
 per-symbol weighted interval scheduling at $500 legs, jointly repaired for the
 $1,000 cash constraint, then improved by local search (remove / resize / shift
 / split / add, every move judged by an exact port of the harness fill model).
-Dev result (grade-local, 2x, L1 reproduced): **+$__DEV_PNL__** net, maxDD
-__DEV_MAXDD__, __DEV_TRADES__ trades, 0 rejected orders.
+Dev result (grade-local, 2x, L1 reproduced): **+$89.470695** net, maxDD
+0.002907303, 78 trades, 0 rejected orders.
 
 **Live mode.** A causal engine for the unseen race window — it never replays
 the dev schedule:
@@ -28,10 +28,10 @@ the dev schedule:
   stays met even on a choppy day; a filler position is topped up to the trend
   size when the trend signal fires on the same symbol.
 
-Live-only on the dev window (fingerprint broken, grade-local): **+$__LIVE_PNL__**,
-__LIVE_TRADES__ trades, maxDD __LIVE_MAXDD__ — vs −$1.15 / 22 trades for the
-v1 live arm. Positive in the first half (+$__LIVE_H1__) and near-flat in the
-second (−$__LIVE_H2__), with bounded bleed on synthetic stress windows
+Live-only on the dev window (fingerprint broken, grade-local): **+$6.738827**,
+36 trades, maxDD 0.007193325 — vs −$1.15 / 22 trades for the
+v1 live arm. Positive in the first half (+$4.97) and near-flat in the
+second (−$0.81) on the design model, with bounded bleed on synthetic stress windows
 (reversed / sign-flipped / block-bootstrapped).
 
 ## Layout
